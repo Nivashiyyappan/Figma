@@ -1,0 +1,101 @@
+.a {
+  background-color: #2ee7d8;
+  width: 100%;
+  min-width: 420px;
+  min-height: 595px;
+  position: relative;
+}
+
+.a .rectangle {
+  position: absolute;
+  top: 167px;
+  left: 144px;
+  width: 109px;
+  height: 46px;
+}
+
+.a .sec-logo {
+  position: absolute;
+  top: 27px;
+  left: 28px;
+  width: 363px;
+  height: 81px;
+  aspect-ratio: 4.59;
+}
+
+.a .text-wrapper {
+  position: absolute;
+  top: 174px;
+  left: 165px;
+  width: 118px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #071317;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.a .div {
+  position: absolute;
+  top: 272px;
+  left: 37px;
+  width: 160px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.a .rectangle-2 {
+  position: absolute;
+  top: 265px;
+  left: 183px;
+  width: 198px;
+  height: 43px;
+  background-color: #d9d9d9;
+}
+
+.a .text-wrapper-2 {
+  position: absolute;
+  top: 379px;
+  left: 37px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.a .img {
+  position: absolute;
+  top: 370px;
+  left: 186px;
+  width: 191px;
+  height: 47px;
+}
+
+.a .rectangle-3 {
+  position: absolute;
+  top: 486px;
+  left: 171px;
+  width: 105px;
+  height: 46px;
+  background-color: #ff0404;
+}
+
+.a .text-wrapper-3 {
+  position: absolute;
+  top: 494px;
+  left: 192px;
+  width: 79px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
